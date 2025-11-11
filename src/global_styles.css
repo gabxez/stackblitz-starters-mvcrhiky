@@ -1,0 +1,55 @@
+/* Add application styles & imports to this file! */
+:root {
+  --bg: #0b1220;
+  --card: #121a2b;
+  --text: #eaf1ff;
+  --muted: #93a4c8;
+  --accent: #2bd576;
+  --accent-2: #27b7ff;
+  --warn: #ffcf33;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: var(--text);
+  background: radial-gradient(1200px 800px at top right, #13203a 0%, var(--bg) 45%) no-repeat, var(--bg);
+}
+
+.container { max-width: 1080px; margin: 0 auto; padding: 16px; }
+.nav {
+  display: flex; gap: 12px; align-items: center; padding: 12px 16px;
+  background: rgba(255,255,255,0.04); backdrop-filter: blur(6px); position: sticky; top: 0; z-index: 5;
+}
+.nav a {
+  color: var(--text); text-decoration: none; padding: 8px 12px; border-radius: 10px;
+}
+.nav a.active, .nav a:hover { background: rgba(255,255,255,0.08); }
+
+.card {
+  background: var(--card); border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px; padding: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.25); margin-bottom: 16px;
+}
+
+.grid { display: grid; gap: 16px; }
+.grid-2 { grid-template-columns: 1fr 1fr; }
+@media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+
+.badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; color:#001b0e; background: var(--accent); }
+
+.btn {
+  display:inline-flex; align-items:center; gap:8px; border:1px solid rgba(255,255,255,0.12);
+  border-radius: 12px; padding:10px 14px; background: rgba(255,255,255,0.05); color: var(--text); cursor:pointer;
+}
+.btn:hover { background: rgba(255,255,255,0.1); }
+
+input, select {
+  width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.04); color: var(--text);
+}
+
+.map { height: 520px; border-radius: 16px; overflow: hidden; }
+.small { font-size: 12px; color: var(--muted); }
+.kpi { font-weight: 700; font-size: 22px; }
